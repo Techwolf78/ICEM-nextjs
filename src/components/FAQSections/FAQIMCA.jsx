@@ -48,7 +48,7 @@ const staffData = [
     qualification: "MCA",
     doj: "01/10/2026",
     dob: "",
-    image: "/programs/mca/sujata_phalake.webp",
+    image: "/Programs/MCA/sujata_phalake.webp",
   },
 ];
 

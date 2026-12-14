@@ -104,7 +104,7 @@ const staffData = [
     qualification: "BCA, MCA",
     doj: "03/02/2026",
     dob: "",
-    image: "/programs/mca/vaishali_hatkar.webp",
+    image: "/Programs/MCA/vaishali_hatkar.webp",
   },
 ];
 
@@ -132,22 +132,22 @@ const newsletterList = [
   {
     id: "mca-magazine-june-sep-2026",
     label: "MCA Magazine (June – Sept 2026)",
-    pdf: "/programs/mca/mca_magazine_june_sep_2026.pdf",
+    pdf: "/Programs/MCA/mca_magazine_june_sep_2026.pdf",
   },
   {
     id: "mca-newsletter-2025-26",
     label: "MCA Newsletter 2025-26",
-    pdf: "/programs/mca/mca_newsletter_2025_26.pdf",
+    pdf: "/Programs/MCA/mca_newsletter_2025_26.pdf",
   },
   {
     id: "mca-newsletter-2024-25",
     label: "MCA Newsletter 2024-25",
-    pdf: "/programs/mca/mca_newsletter_2024_25.pdf",
+    pdf: "/Programs/MCA/mca_newsletter_2024_25.pdf",
   },
   {
     id: "mca-newsletter-2023-24",
     label: "MCA Newsletter 2023-24",
-    pdf: "/programs/mca/mca_newsletter_2023_24.pdf",
+    pdf: "/Programs/MCA/mca_newsletter_2023_24.pdf",
   },
 ];
 
@@ -156,18 +156,18 @@ const activitiesList = [
     heading: "1. Kalavishkar & Sports (2025–26)",
     desc: `The Department of MCA actively participated in Kalavishkar 2025–26 and Sports 2025–26 events.`,
     images: [
-      "/programs/mca/kalavishkar_2025_26_1.webp",
-      "/programs/mca/kalavishkar_2025_26_2.webp",
-      "/programs/mca/kalavishkar_2025_26_3.webp",
+      "/Programs/MCA/kalavishkar_2025_26_1.webp",
+      "/Programs/MCA/kalavishkar_2025_26_2.webp",
+      "/Programs/MCA/kalavishkar_2025_26_3.webp",
     ],
     pdfs: [
       {
         label: "Kalavishkar 2025-26 Report",
-        pdf: "/programs/mca/kalavishkar_2025_26.pdf",
+        pdf: "/Programs/MCA/kalavishkar_2025_26.pdf",
       },
       {
         label: "Sports 2025-26 Report",
-        pdf: "/programs/mca/sports_2025_26.pdf",
+        pdf: "/Programs/MCA/sports_2025_26.pdf",
       },
     ],
   },
@@ -177,17 +177,17 @@ const activitiesList = [
 
 The session was conducted from 09:00 AM to 04:30 PM under the guidance of Prof. Atul Gore Sir.`,
     images: [
-      "/programs/mca/omt_1.webp",
-      "/programs/mca/omt_2.webp",
-      "/programs/mca/omt_3.webp",
-      "/programs/mca/omt_4.webp",
-      "/programs/mca/omt_5.webp",
-      "/programs/mca/omt_6.webp",
+      "/Programs/MCA/omt_1.webp",
+      "/Programs/MCA/omt_2.webp",
+      "/Programs/MCA/omt_3.webp",
+      "/Programs/MCA/omt_4.webp",
+      "/Programs/MCA/omt_5.webp",
+      "/Programs/MCA/omt_6.webp",
     ],
     pdfs: [
       {
         label: "OMT Report",
-        pdf: "/programs/mca/omt_report.pdf",
+        pdf: "/Programs/MCA/omt_report.pdf",
       },
     ],
   },
@@ -199,7 +199,7 @@ The session was coordinated by Prof. Dhanashree Pisal, who took the initiative t
     pdfs: [
       {
         label: 'Expert Talk on "Technology Transfer" Report',
-        pdf: "/programs/mca/technology_transfer_report.pdf",
+        pdf: "/Programs/MCA/technology_transfer_report.pdf",
       },
     ],
   },
@@ -211,7 +211,7 @@ This event aimed to foster creativity, problem-solving, and an entrepreneurial m
     pdfs: [
       {
         label: "Innovative Ideas Presentation Report",
-        pdf: "/programs/mca/innovative_ideas_presentation.pdf",
+        pdf: "/Programs/MCA/innovative_ideas_presentation.pdf",
       },
     ],
   },
@@ -228,11 +228,11 @@ Both events were coordinated by Prof. Dhanashree Patil.`,
     pdfs: [
       {
         label: "Technofest 2026 Report",
-        pdf: "/programs/mca/technofest_2026_report.pdf",
+        pdf: "/Programs/MCA/technofest_2026_report.pdf",
       },
       {
         label: "Vibe Vista 2025-26",
-        pdf: "/programs/mca/vibe_vista_2025_26.pdf",
+        pdf: "/Programs/MCA/vibe_vista_2025_26.pdf",
       },
     ],
   },
@@ -250,7 +250,7 @@ Total 55 students actively participated in fort cleaning activity. The activity 
     pdfs: [
       {
         label: "Fort Cleaning Activity Report",
-        pdf: "/programs/mca/fort_cleaning_activity_report.pdf",
+        pdf: "/Programs/MCA/fort_cleaning_activity_report.pdf",
       },
     ],
   },

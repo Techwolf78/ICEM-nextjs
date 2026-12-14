@@ -913,7 +913,7 @@ const staffData = [
     Qualification: "MCA",
     DOJ: "01.10.2026",
     DOB: "",
-    imagePath: "/programs/mca/sujata_phalake.webp",
+    imagePath: "/Programs/MCA/sujata_phalake.webp",
   },
   {
     "Sr.No.": "86",
@@ -924,7 +924,7 @@ const staffData = [
     Qualification: "BCA, MCA",
     DOJ: "03.02.2026",
     DOB: "",
-    imagePath: "/programs/mca/vaishali_hatkar.webp",
+    imagePath: "/Programs/MCA/vaishali_hatkar.webp",
   },
 ];
 

@@ -39,6 +39,17 @@ const staffData = [
     dob: "28/10/1998",
     image: "/faculty/final_Icem_branding/mca/Mrs. Vaishali Hatkar.webp",
   },
+  {
+    sn: 4,
+    id: "3553",
+    name: "Ms. Sujata Phalake",
+    designation: "Assistant Professor",
+    department: "Integrated MCA",
+    qualification: "MCA",
+    doj: "01/10/2026",
+    dob: "",
+    image: "/programs/mca/sujata_phalake.webp",
+  },
 ];
 
 // ================== SYLLABUS DATA ==================

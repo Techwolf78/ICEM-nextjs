@@ -97,14 +97,14 @@ const staffData = [
   },
   {
     sn: 9,
-    id: "3553",
-    name: "Ms. Sujata Phalake",
+    id: "3274",
+    name: "Mrs. Vaishali Sachin Hatkar",
     designation: "Assistant Professor",
     department: "MCA",
-    qualification: "MCA",
-    doj: "01/10/2026",
+    qualification: "BCA, MCA",
+    doj: "03/02/2026",
     dob: "",
-    image: "/programs/mca/sujata_phalake.webp",
+    image: "/programs/mca/vaishali_hatkar.webp",
   },
 ];
 
@@ -127,39 +127,96 @@ const syllabusList = [
   },
 ];
 
+// ================== NEWSLETTER / MAGAZINE DATA ==================
+const newsletterList = [
+  {
+    id: "mca-magazine-june-sep-2026",
+    label: "MCA Magazine (June – Sept 2026)",
+    pdf: "/programs/mca/mca_magazine_june_sep_2026.pdf",
+  },
+  {
+    id: "mca-newsletter-2025-26",
+    label: "MCA Newsletter 2025-26",
+    pdf: "/programs/mca/mca_newsletter_2025_26.pdf",
+  },
+  {
+    id: "mca-newsletter-2024-25",
+    label: "MCA Newsletter 2024-25",
+    pdf: "/programs/mca/mca_newsletter_2024_25.pdf",
+  },
+  {
+    id: "mca-newsletter-2023-24",
+    label: "MCA Newsletter 2023-24",
+    pdf: "/programs/mca/mca_newsletter_2023_24.pdf",
+  },
+];
+
 const activitiesList = [
   {
-    heading: "1. Session “Innovation/Start up Eco System”",
+    heading: "1. Kalavishkar & Sports (2025–26)",
+    desc: `The Department of MCA actively participated in Kalavishkar 2025–26 and Sports 2025–26 events.`,
+    images: [
+      "/programs/mca/kalavishkar_2025_26_1.webp",
+      "/programs/mca/kalavishkar_2025_26_2.webp",
+      "/programs/mca/kalavishkar_2025_26_3.webp",
+    ],
+    pdfs: [
+      {
+        label: "Kalavishkar 2025-26 Report",
+        pdf: "/programs/mca/kalavishkar_2025_26.pdf",
+      },
+      {
+        label: "Sports 2025-26 Report",
+        pdf: "/programs/mca/sports_2025_26.pdf",
+      },
+    ],
+  },
+  {
+    heading: "2. OMT for FYMCA",
+    desc: `The Outdoor Management Training (OMT) on September 13, 2025 was a full-day session aimed at enhancing teamwork, leadership, and problem-solving abilities.
+
+The session was conducted from 09:00 AM to 04:30 PM under the guidance of Prof. Atul Gore Sir.`,
+    images: [
+      "/programs/mca/omt_1.webp",
+      "/programs/mca/omt_2.webp",
+      "/programs/mca/omt_3.webp",
+      "/programs/mca/omt_4.webp",
+      "/programs/mca/omt_5.webp",
+      "/programs/mca/omt_6.webp",
+    ],
+    pdfs: [
+      {
+        label: "OMT Report",
+        pdf: "/programs/mca/omt_report.pdf",
+      },
+    ],
+  },
+  {
+    heading: "3. Institution’s Innovation Council (IIC)",
     desc: `The Department of MASTERS IN COMPUTER APPLICATIONS at Imperial College of Engineering and Management (ICEM) organized an insightful session on the topic "Innovation/Start-Up Ecosystem" under the banner of the Institution’s Innovation Council (IIC) on 23rd July 2025.
 
 The session was coordinated by Prof. Dhanashree Pisal, who took the initiative to facilitate this enriching experience for the students. The session was delivered by Prof. Aditi Huparikar, a knowledgeable and experienced speaker in the domain of entrepreneurship and innovation.`,
+    pdfs: [
+      {
+        label: 'Expert Talk on "Technology Transfer" Report',
+        pdf: "/programs/mca/technology_transfer_report.pdf",
+      },
+    ],
   },
   {
-    heading: "2. Project Presentation on Innovative Ideas",
+    heading: "4. Project Presentation on Innovative Ideas",
     desc: `The Department of MCA at Indira College of Engineering & Management organized an "Innovative Ideas Project Presentation" on 22nd April, 2025 under the Institution’s Innovation Council (IIC) initiative for FYMCA students.
 
 This event aimed to foster creativity, problem-solving, and an entrepreneurial mindset among first-year students. Held on campus, the activity encouraged participants to present unique project ideas addressing real-world challenges across domains like technology, healthcare, education, and sustainability.`,
+    pdfs: [
+      {
+        label: "Innovative Ideas Presentation Report",
+        pdf: "/programs/mca/innovative_ideas_presentation.pdf",
+      },
+    ],
   },
   {
-    heading: "3. Fort Cleaning Activity",
-    desc: `The MCA Department organized a Fort Cleaning Activity on 7th December 2024 to promote cleanliness and heritage conservation.
-
-Total 55 students actively participated in fort cleaning activity. The activity was coordinated by Prof. Dhanashree Patil.`,
-  },
-  {
-    heading: "4. Copyright Filing Process",
-    desc: `Institution’s Innovation Council at ICEM & MCA Department organized an IPR session on “Copyright Filing Process” on 7th Feb, 2025 from 3 pm to 5 pm.
-
-Prof. Dhanashree Patil guided FYMCA students through the step-by-step procedure of filing a copyright application.`,
-  },
-  {
-    heading: "5. Project Presentation on Innovative Ideas",
-    desc: `The Department of MCA at Indira College of Engineering & Management organized a "Project Presentation on Innovative Ideas" on 19th Nov, 2024 under the Institution’s Innovation Council (IIC).
-
-This initiative fostered creativity, problem-solving, and an entrepreneurial mindset among students.`,
-  },
-  {
-    heading: "6. Teckshetra-2025",
+    heading: "5. Techfest",
     desc: `Department of MCA successfully organized Teckshetra 2025 on 17th Feb, 2025 with enthusiastic participation from various colleges.
 
 Two major events were organized:
@@ -168,18 +225,46 @@ Two major events were organized:
 2. CodeFest Competition
 
 Both events were coordinated by Prof. Dhanashree Patil.`,
+    pdfs: [
+      {
+        label: "Technofest 2026 Report",
+        pdf: "/programs/mca/technofest_2026_report.pdf",
+      },
+      {
+        label: "Vibe Vista 2025-26",
+        pdf: "/programs/mca/vibe_vista_2025_26.pdf",
+      },
+    ],
   },
   {
-    heading: "7. Industry Visit",
+    heading: "6. Copyright Filing Process",
+    desc: `Institution’s Innovation Council at ICEM & MCA Department organized an IPR session on “Copyright Filing Process” on 7th Feb, 2025 from 3 pm to 5 pm.
+
+Prof. Dhanashree Patil guided FYMCA students through the step-by-step procedure of filing a copyright application.`,
+  },
+  {
+    heading: "7. Fort Cleaning Activity",
+    desc: `The MCA Department organized a Fort Cleaning Activity on 7th December 2024 to promote cleanliness and heritage conservation.
+
+Total 55 students actively participated in fort cleaning activity. The activity was coordinated by Prof. Dhanashree Patil.`,
+    pdfs: [
+      {
+        label: "Fort Cleaning Activity Report",
+        pdf: "/programs/mca/fort_cleaning_activity_report.pdf",
+      },
+    ],
+  },
+  {
+    heading: "8. Project Presentation on Innovative Ideas",
+    desc: `The Department of MCA at Indira College of Engineering & Management organized a "Project Presentation on Innovative Ideas" on 19th Nov, 2024 under the Institution’s Innovation Council (IIC).
+
+This initiative fostered creativity, problem-solving, and an entrepreneurial mindset among students.`,
+  },
+  {
+    heading: "9. Industry Visit",
     desc: `The MCA Department organized an insightful industry visit to the Software Technology Parks of India (STPI) on 14th November 2024.
 
 Mr. Manhar Gadhavi delivered an interactive session on current IT trends and the importance of professional networking.`,
-  },
-  {
-    heading: "8. OMT for FY MCA batch 2025–2027",
-    desc: `The Outdoor Management Training (OMT) on September 13, 2025 was a full-day session aimed at enhancing teamwork, leadership, and problem-solving abilities.
-
-The session was conducted from 09:00 AM to 04:30 PM under the guidance of Prof. Atul Gore Sir.`,
   },
 ];
 
@@ -299,6 +384,10 @@ export default function FAQMCA() {
     Activities: {
       type: "activities",
       content: activitiesList,
+    },
+    "Newsletter/ Magazine": {
+      type: "syllabus",
+      content: newsletterList,
     },
   };
 
@@ -577,12 +666,47 @@ export default function FAQMCA() {
                       {ac.desc}
                     </p>
 
+                    {ac.pdfs && ac.pdfs.length > 0 && (
+                      <div className="flex flex-wrap gap-3 pt-1">
+                        {ac.pdfs.map((item, i) => (
+                          <a
+                            key={i}
+                            href={item.pdf}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center px-4 py-2 bg-secondary text-white text-sm font-medium rounded-md hover:opacity-90 transition-opacity"
+                          >
+                            {item.label} (View / Download)
+                          </a>
+                        ))}
+                      </div>
+                    )}
+
                     {/* IMAGE SPACE */}
-                    <div className="w-full h-64 bg-gray-200 rounded-lg flex items-center justify-center">
-                      <p className="text-gray-500">
-                        [ Image will be added here ]
-                      </p>
-                    </div>
+                    {ac.images && ac.images.length > 0 ? (
+                      <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        {ac.images.map((imgSrc, i) => (
+                          <div
+                            key={i}
+                            className="overflow-hidden rounded-lg border border-gray-200 bg-gray-50"
+                          >
+                            <img
+                              src={imgSrc}
+                              alt={`${ac.heading} ${i + 1}`}
+                              className="w-full h-44 object-cover"
+                            />
+                          </div>
+                        ))}
+                      </div>
+                    ) : ac.image ? (
+                      <div className="w-full overflow-hidden rounded-lg border border-gray-200">
+                        <img
+                          src={ac.image}
+                          alt={ac.heading}
+                          className="w-full h-64 md:h-80 object-cover"
+                        />
+                      </div>
+                    ) : null}
                   </div>
                 </details>
               </div>

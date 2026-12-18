@@ -368,6 +368,41 @@ export default function FAQMBA() {
       type: "syllabus",
       content: syllabusList,
     },
+    "Course Outcome SPPU Syllabus": {
+      type: "syllabus",
+      content: [
+        {
+          id: "mba-course-outcomes-sppu-2019-2022",
+          label: "MBA Course Outcomes - All Courses Sem I to IV (SPPU 2019 Pattern, Revised 2022)",
+          pdf: "/programs/MBA/mba_course_outcomes_sppu_syllabus.pdf",
+        },
+      ],
+    },
+    "NBA Documents": {
+      type: "syllabus",
+      content: [
+        {
+          id: "mba-department-organogram",
+          label: "MBA Department Organogram",
+          pdf: "/programs/MBA/mba_department_organogram.pdf",
+        },
+        {
+          id: "icem-research-development-policy-2026",
+          label: "ICEM Research and Development Policy 2026 (w.e.f. 01-04-2026)",
+          pdf: "/programs/MBA/icem_research_and_development_policy_2026.pdf",
+        },
+        {
+          id: "icem-research-incentive-scheme-2022",
+          label: "ICEM Research Incentive Scheme (w.e.f. 01-01-2022)",
+          pdf: "/programs/MBA/icem_research_incentive_scheme_2022.pdf",
+        },
+        {
+          id: "it-info-security-governance-policy-2026",
+          label: "IT and Information Security Governance Policy 2026",
+          pdf: "/programs/MBA/it_and_information_security_governance_policy_2026.pdf",
+        },
+      ],
+    },
     Newsletter: {
       type: "syllabus",
       content: [

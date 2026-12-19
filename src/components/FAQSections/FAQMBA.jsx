@@ -525,10 +525,10 @@ export default function FAQMBA() {
                   className="border border-gray-200 rounded-lg p-3 md:p-4 hover:bg-gray-50 transition-colors"
                 >
                   <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                    <h5 className="font-semibold text-gray-800">
+                    <h5 className="font-semibold text-gray-800 flex-1">
                       {item.label}
                     </h5>
-                    <div className="flex flex-wrap gap-2">
+                    <div className="flex flex-nowrap shrink-0 gap-2">
                       {isPdf && (
                         <button
                           onClick={() => {
@@ -538,7 +538,7 @@ export default function FAQMBA() {
                               setActivePreviewId(item.id);
                             }
                           }}
-                          className="px-4 py-2 bg-secondary text-white rounded-md text-sm hover:bg-secondary/90 transition-colors"
+                          className="px-4 py-2 bg-secondary text-white rounded-md text-sm hover:bg-secondary/90 transition-colors whitespace-nowrap"
                         >
                           {isPreviewOpen ? "Close Preview" : "View"}
                         </button>
@@ -546,7 +546,7 @@ export default function FAQMBA() {
                       <a
                         href={item.pdf}
                         download
-                        className="px-4 py-2 bg-gray-200 text-gray-800 rounded-md text-sm hover:bg-gray-300 transition-colors font-medium"
+                        className="px-4 py-2 bg-gray-200 text-gray-800 rounded-md text-sm hover:bg-gray-300 transition-colors font-medium whitespace-nowrap"
                       >
                         Download
                       </a>

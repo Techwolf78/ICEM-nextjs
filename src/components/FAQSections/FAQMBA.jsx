@@ -403,6 +403,76 @@ export default function FAQMBA() {
         },
       ],
     },
+    "Vision, Mission, PEOs, POs & PSOs": {
+      type: "syllabus",
+      content: [
+        {
+          id: "mba-vision",
+          label: "01 MBA - Vision",
+          pdf: "/programs/MBA/mba_vision.pdf",
+        },
+        {
+          id: "mba-mission",
+          label: "02 MBA - Mission",
+          pdf: "/programs/MBA/mba_mission.pdf",
+        },
+        {
+          id: "mba-peos",
+          label: "03 MBA - Program Educational Objectives (PEOs)",
+          pdf: "/programs/MBA/mba_peos.pdf",
+        },
+        {
+          id: "mba-pos",
+          label: "04 MBA - Program Outcomes (POs)",
+          pdf: "/programs/MBA/mba_pos.pdf",
+        },
+        {
+          id: "mba-psos",
+          label: "05 MBA - Program Specific Outcomes (PSOs)",
+          pdf: "/programs/MBA/mba_psos.pdf",
+        },
+      ],
+    },
+    "Teaching Cases": {
+      type: "syllabus",
+      content: [
+        {
+          id: "teaching-cases-book-published-isbn",
+          label: "Teaching Cases Book Published with ISBN No.",
+          pdf: "/programs/MBA/teaching_cases_book_published_isbn.pdf",
+        },
+      ],
+    },
+    "Academic Council": {
+      type: "syllabus",
+      content: [
+        {
+          id: "constitution-academic-council-2026-27",
+          label: "Constitution of Academic Council 2026-27 (Signed Copy)",
+          pdf: "/programs/MBA/constitution_academic_council_2026_27.pdf",
+        },
+      ],
+    },
+    "Governing Body Council Committee": {
+      type: "syllabus",
+      content: [
+        {
+          id: "constitution-governing-body-2025-27",
+          label: "Constitution of Governing Body 2025-26 and 2026-27 (Signed Copy)",
+          pdf: "/programs/MBA/constitution_governing_body_2025_27.pdf",
+        },
+      ],
+    },
+    "Strategic Plan 2024-2028": {
+      type: "syllabus",
+      content: [
+        {
+          id: "icem-strategic-plan-2024-2028",
+          label: "ICEM Strategic Plan 2024-2028",
+          pdf: "/programs/MBA/icem_strategic_plan_2024_2028.pdf",
+        },
+      ],
+    },
     Newsletter: {
       type: "syllabus",
       content: [

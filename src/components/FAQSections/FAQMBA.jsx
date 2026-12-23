@@ -226,6 +226,37 @@ export default function FAQMBA() {
     },
     // ================= NEW SECTIONS FOR IMCA =================
 
+    "Vision, Mission, PEOs, POs & PSOs": {
+      type: "syllabus",
+      content: [
+        {
+          id: "mba-vision",
+          label: "01 MBA - Vision",
+          pdf: "/programs/MBA/mba_vision.pdf",
+        },
+        {
+          id: "mba-mission",
+          label: "02 MBA - Mission",
+          pdf: "/programs/MBA/mba_mission.pdf",
+        },
+        {
+          id: "mba-peos",
+          label: "03 MBA - Program Educational Objectives (PEOs)",
+          pdf: "/programs/MBA/mba_peos.pdf",
+        },
+        {
+          id: "mba-pos",
+          label: "04 MBA - Program Outcomes (POs)",
+          pdf: "/programs/MBA/mba_pos.pdf",
+        },
+        {
+          id: "mba-psos",
+          label: "05 MBA - Program Specific Outcomes (PSOs)",
+          pdf: "/programs/MBA/mba_psos.pdf",
+        },
+      ],
+    },
+
     "FRA - Fee Structure": {
       type: "syllabus",
       content: [
@@ -272,6 +303,17 @@ export default function FAQMBA() {
           intake: "30 Seats",
           duration: "2 Years",
           type: "Flexible / Part Time",
+        },
+      ],
+    },
+
+    "Strategic Plan 2024-2028": {
+      type: "syllabus",
+      content: [
+        {
+          id: "icem-strategic-plan-2024-2028",
+          label: "ICEM Strategic Plan 2024-2028",
+          pdf: "/programs/MBA/icem_strategic_plan_2024_2028.pdf",
         },
       ],
     },
@@ -401,35 +443,20 @@ export default function FAQMBA() {
           label: "IT and Information Security Governance Policy 2026",
           pdf: "/programs/MBA/it_and_information_security_governance_policy_2026.pdf",
         },
-      ],
-    },
-    "Vision, Mission, PEOs, POs & PSOs": {
-      type: "syllabus",
-      content: [
         {
-          id: "mba-vision",
-          label: "01 MBA - Vision",
-          pdf: "/programs/MBA/mba_vision.pdf",
+          id: "icem-delegation-of-powers",
+          label: "Delegation of Administrative and Decision-Making Powers - MBA Department",
+          pdf: "/programs/MBA/icem_delegation_of_powers.pdf",
         },
         {
-          id: "mba-mission",
-          label: "02 MBA - Mission",
-          pdf: "/programs/MBA/mba_mission.pdf",
+          id: "icem-policy-manual",
+          label: "ICEM Policy Manual",
+          pdf: "/programs/MBA/icem_policy_manual.pdf",
         },
         {
-          id: "mba-peos",
-          label: "03 MBA - Program Educational Objectives (PEOs)",
-          pdf: "/programs/MBA/mba_peos.pdf",
-        },
-        {
-          id: "mba-pos",
-          label: "04 MBA - Program Outcomes (POs)",
-          pdf: "/programs/MBA/mba_pos.pdf",
-        },
-        {
-          id: "mba-psos",
-          label: "05 MBA - Program Specific Outcomes (PSOs)",
-          pdf: "/programs/MBA/mba_psos.pdf",
+          id: "mba-placement-record-2021-25",
+          label: "MBA Placement Record - Batches 2021-23, 2022-24, 2023-25",
+          pdf: "/programs/MBA/mba_placement_record_2021_25.pdf",
         },
       ],
     },
@@ -463,13 +490,88 @@ export default function FAQMBA() {
         },
       ],
     },
-    "Strategic Plan 2024-2028": {
+    "MBA Department Academic Calendars": {
       type: "syllabus",
       content: [
         {
-          id: "icem-strategic-plan-2024-2028",
-          label: "ICEM Strategic Plan 2024-2028",
-          pdf: "/programs/MBA/icem_strategic_plan_2024_2028.pdf",
+          id: "mba-academic-calendar-2023-24-sem-1-3",
+          label: "MBA Academic Calendar AY 2023-24 - Sem I and III",
+          pdf: "/programs/MBA/mba_academic_calendar_2023_24_sem_1_3.pdf",
+        },
+        {
+          id: "mba-academic-calendar-2023-24-sem-2-4",
+          label: "MBA Academic Calendar AY 2023-24 - Sem II and IV",
+          pdf: "/programs/MBA/mba_academic_calendar_2023_24_sem_2_4.pdf",
+        },
+        {
+          id: "mba-academic-calendar-2024-25-sem-1-3",
+          label: "MBA Academic Calendar AY 2024-25 - Sem I and III",
+          pdf: "/programs/MBA/mba_academic_calendar_2024_25_sem_1_3.pdf",
+        },
+        {
+          id: "mba-academic-calendar-2024-25-sem-2-4",
+          label: "MBA Academic Calendar AY 2024-25 - Sem II and IV",
+          pdf: "/programs/MBA/mba_academic_calendar_2024_25_sem_2_4.pdf",
+        },
+        {
+          id: "mba-academic-calendar-2025-26",
+          label: "MBA Academic Calendar AY 2025-26 (Sept 2025 - May 2026)",
+          pdf: "/programs/MBA/mba_academic_calendar_2025_26.pdf",
+        },
+        {
+          id: "mba-academic-calendar-2026-27-sem-3",
+          label: "MBA Academic Calendar AY 2026-27 - Sem III",
+          pdf: "/programs/MBA/mba_academic_calendar_2026_27_sem_3.pdf",
+        },
+      ],
+    },
+    "MBA Department DAAC Committee": {
+      type: "syllabus",
+      content: [
+        {
+          id: "mba-daac-committee-2022-23",
+          label: "MBA Department - DAAC Committee Members - AY 2022-23",
+          pdf: "/programs/MBA/mba_daac_committee_2022_23.pdf",
+        },
+        {
+          id: "mba-daac-committee-2023-24",
+          label: "MBA Department - DAAC Committee Members - AY 2023-24",
+          pdf: "/programs/MBA/mba_daac_committee_2023_24.pdf",
+        },
+        {
+          id: "mba-daac-committee-2024-25",
+          label: "MBA Department - DAAC Committee Members - AY 2024-25",
+          pdf: "/programs/MBA/mba_daac_committee_2024_25.pdf",
+        },
+        {
+          id: "mba-daac-committee-2025-26",
+          label: "MBA Department - DAAC Committee Members - AY 2025-26",
+          pdf: "/programs/MBA/mba_daac_committee_2025_26.pdf",
+        },
+        {
+          id: "mba-daac-committee-2026-27",
+          label: "MBA Department - DAAC Committee Members - AY 2026-27",
+          pdf: "/programs/MBA/mba_daac_committee_2026_27.pdf",
+        },
+      ],
+    },
+    "MBA Department BoS Committee": {
+      type: "syllabus",
+      content: [
+        {
+          id: "mba-bos-committee-2024-25",
+          label: "MBA Department - BoS Committee Members - AY 2024-25",
+          pdf: "/programs/MBA/mba_bos_committee_2024_25.pdf",
+        },
+        {
+          id: "mba-bos-committee-2025-26",
+          label: "MBA Department - BoS Committee Members - AY 2025-26",
+          pdf: "/programs/MBA/mba_bos_committee_2025_26.pdf",
+        },
+        {
+          id: "mba-bos-committee-2026-27",
+          label: "MBA Department - BoS Committee Members - AY 2026-27",
+          pdf: "/programs/MBA/mba_bos_committee_2026_27.pdf",
         },
       ],
     },

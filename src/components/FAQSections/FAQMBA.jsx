@@ -575,6 +575,41 @@ export default function FAQMBA() {
         },
       ],
     },
+    "MBA Department - ICT Tools in Teaching": {
+      type: "syllabus",
+      content: [
+        {
+          id: "mba-ict-tools-2023-24-qrm-sem2",
+          label: "AY 2023-24 - Qualitative Research Methods (QRM, 210) - Sem II",
+          pdf: "/programs/MBA/mba_ict_tools_2023_24_qrm_sem2.pdf",
+        },
+        {
+          id: "mba-ict-tools-2024-25-cthrm-sem4",
+          label: "AY 2024-25 - Current Trends and Cases in HRM (CTHRM, 404 HR) - Sem IV",
+          pdf: "/programs/MBA/mba_ict_tools_2024_25_cthrm_sem4.pdf",
+        },
+        {
+          id: "mba-ict-tools-2024-25-snvm-sem1",
+          label: "AY 2024-25 - Start Up and New Venture Management (SNVM, GC-06) - Sem I",
+          pdf: "/programs/MBA/mba_ict_tools_2024_25_snvm_sem1.pdf",
+        },
+        {
+          id: "mba-ict-tools-2025-26-tatm-sem3",
+          label: "AY 2025-26 - Talent Acquisition and Talent Management (TATM, SE-HR-06) - Sem III",
+          pdf: "/programs/MBA/mba_ict_tools_2025_26_tatm_sem3.pdf",
+        },
+        {
+          id: "mba-ict-tools-2026-27-snvm-sem1",
+          label: "AY 2026-27 - Start Up and New Venture Management (SNVM, GC-06) - Sem I",
+          pdf: "/programs/MBA/mba_ict_tools_2026_27_snvm_sem1.pdf",
+        },
+        {
+          id: "mba-ict-tools-2026-27-tatm-sem1",
+          label: "AY 2026-27 - Talent Acquisition and Talent Management (TATM, SE-HR-06) - Sem I",
+          pdf: "/programs/MBA/mba_ict_tools_2026_27_tatm_sem1.pdf",
+        },
+      ],
+    },
     Newsletter: {
       type: "syllabus",
       content: [

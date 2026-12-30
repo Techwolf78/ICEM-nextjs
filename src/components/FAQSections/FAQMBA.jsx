@@ -615,6 +615,76 @@ export default function FAQMBA() {
         },
       ],
     },
+    "MoUs with Industry": {
+      type: "syllabus",
+      content: [
+        {
+          id: "mba-mous-2022-23",
+          label: "MoUs with Industry - 2022-23",
+          pdf: "/programs/MBA/mba_mous_with_industry_2022_23.pdf",
+        },
+        {
+          id: "mba-mous-2023-24",
+          label: "MoUs with Industry - 2023-24",
+          pdf: "/programs/MBA/mba_mous_with_industry_2023_24.pdf",
+        },
+        {
+          id: "mba-mous-2024",
+          label: "MoUs with Industry - 2024 (Signed)",
+          pdf: "/programs/MBA/mba_mous_with_industry_2024.pdf",
+        },
+        {
+          id: "mba-mous-2025",
+          label: "MoUs with Industry - 2025 (Signed)",
+          pdf: "/programs/MBA/mba_mous_with_industry_2025.pdf",
+        },
+        {
+          id: "mba-mous-2026",
+          label: "MoUs with Industry - 2026 (Signed)",
+          pdf: "/programs/MBA/mba_mous_with_industry_2026.pdf",
+        },
+      ],
+    },
+    "CO PO PSO Attainment Summary 2024-26 Batch": {
+      type: "syllabus",
+      content: [
+        {
+          id: "mba-co-po-pso-attainment-2024-26",
+          label: "CO PO PSO Attainment Summary - MBA Batch 2024-26 (Signed)",
+          pdf: "/programs/MBA/mba_co_po_pso_attainment_2024_26.pdf",
+        },
+      ],
+    },
+    "Alumni Connect": {
+      type: "syllabus",
+      content: [
+        {
+          id: "mba-alumni-connect-2021-27",
+          label: "MBA Department - Alumni Details and Alumni Interaction (AY 2021-22 to 2026-27)",
+          pdf: "/programs/MBA/mba_alumni_connect_2021_27.pdf",
+        },
+      ],
+    },
+    "Faculty Research, FDPs, Patents and Books": {
+      type: "syllabus",
+      content: [
+        {
+          id: "mba-faculty-research-fdps-patents-books",
+          label: "MBA Department - Faculty Research Publications, Patents, Books, Chapters and FDPs (Year-wise)",
+          pdf: "/programs/MBA/mba_faculty_research_fdps_patents_books.pdf",
+        },
+      ],
+    },
+    "Student Achievements, Internships, Live Projects and ED Cell": {
+      type: "syllabus",
+      content: [
+        {
+          id: "mba-student-achievements-internships-ed-cell",
+          label: "MBA Department - Student Achievements, Internships, Live Projects and ED Cell Activities (Year-wise)",
+          pdf: "/programs/MBA/mba_student_achievements_internships_ed_cell.pdf",
+        },
+      ],
+    },
     Newsletter: {
       type: "syllabus",
       content: [

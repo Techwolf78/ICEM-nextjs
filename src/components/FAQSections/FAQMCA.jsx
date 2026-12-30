@@ -153,8 +153,10 @@ const newsletterList = [
 
 const activitiesList = [
   {
-    heading: "1. Kalavishkar & Sports (2025–26)",
-    desc: `The Department of MCA actively participated in Kalavishkar 2025–26 and Sports 2025–26 events.`,
+    heading: "1. Kalavishkar & Sports",
+    desc: `The Department of MCA actively encourages students to participate in cultural, creative, and sporting activities through events such as Kalavishkar and the annual Sports Meet at Indira College of Engineering & Management.
+
+These activities provide students with opportunities to showcase their talents, explore their interests, and develop skills beyond academics. Participation promotes teamwork, leadership, discipline, confidence, sportsmanship, and a spirit of healthy competition, contributing to students' overall personality development.`,
     images: [
       "/Programs/MCA/kalavishkar_2025_26_1.webp",
       "/Programs/MCA/kalavishkar_2025_26_2.webp",
@@ -172,10 +174,12 @@ const activitiesList = [
     ],
   },
   {
-    heading: "2. OMT for FYMCA",
-    desc: `The Outdoor Management Training (OMT) on September 13, 2025 was a full-day session aimed at enhancing teamwork, leadership, and problem-solving abilities.
+    heading: "2. Outdoor Management Training (OMT)",
+    desc: `Outdoor Management Training (OMT) at Indira College of Engineering & Management provides students with experiential learning opportunities beyond the classroom. Through engaging outdoor activities and practical challenges, students develop essential managerial and interpersonal skills.
 
-The session was conducted from 09:00 AM to 04:30 PM under the guidance of Prof. Atul Gore Sir.`,
+The programme focuses on strengthening teamwork, leadership, communication, problem-solving, and decision-making abilities. It also encourages adaptability, confidence, creativity, and resilience by exposing students to real-life challenges.
+
+OMT aims to bridge the gap between theoretical knowledge and practical experience, nurturing responsible, confident, and capable future leaders.`,
     images: [
       "/Programs/MCA/omt_1.webp",
       "/Programs/MCA/omt_2.webp",
@@ -193,9 +197,7 @@ The session was conducted from 09:00 AM to 04:30 PM under the guidance of Prof. 
   },
   {
     heading: "3. Institution’s Innovation Council (IIC)",
-    desc: `The Department of MASTERS IN COMPUTER APPLICATIONS at Imperial College of Engineering and Management (ICEM) organized an insightful session on the topic "Innovation/Start-Up Ecosystem" under the banner of the Institution’s Innovation Council (IIC) on 23rd July 2025.
-
-The session was coordinated by Prof. Dhanashree Pisal, who took the initiative to facilitate this enriching experience for the students. The session was delivered by Prof. Aditi Huparikar, a knowledgeable and experienced speaker in the domain of entrepreneurship and innovation.`,
+    desc: `The Institution's Innovation Council (IIC) at Indira College of Engineering and Management (ICEM) in Parandwadi, Pune, is an initiative established under the guidelines of the Ministry of Education's Innovation Cell (MIC) and AICTE to foster innovation, creativity, and a startup culture on campus.`,
     pdfs: [
       {
         label: 'Expert Talk on "Technology Transfer" Report',
@@ -216,15 +218,10 @@ This event aimed to foster creativity, problem-solving, and an entrepreneurial m
     ],
   },
   {
-    heading: "5. Techfest",
-    desc: `Department of MCA successfully organized Teckshetra 2025 on 17th Feb, 2025 with enthusiastic participation from various colleges.
+    heading: "5. TechFest",
+    desc: `TechFest is an annual technical festival organized by the Department of MCA at Indira College of Engineering & Management, Pune. It provides a vibrant platform for students from various colleges to showcase their technical knowledge, creativity, innovation, and problem-solving abilities.
 
-Two major events were organized:
-
-1. UI Design Competition  
-2. CodeFest Competition
-
-Both events were coordinated by Prof. Dhanashree Patil.`,
+TechFest aims to nurture emerging talent, promote technological excellence, and inspire students to explore new ideas and prepare for the evolving IT industry.`,
     pdfs: [
       {
         label: "Technofest 2026 Report",

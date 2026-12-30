@@ -455,14 +455,9 @@ export default function FAQMBA() {
         },
       ],
     },
-    "NBA Documents": {
+    "Policies": {
       type: "syllabus",
       content: [
-        {
-          id: "mba-department-organogram",
-          label: "MBA Department Organogram",
-          pdf: "/programs/MBA/mba_department_organogram.pdf",
-        },
         {
           id: "icem-research-development-policy-2026",
           label: "ICEM Research and Development Policy 2026 (w.e.f. 01-04-2026)",
@@ -479,18 +474,38 @@ export default function FAQMBA() {
           pdf: "/programs/MBA/it_and_information_security_governance_policy_2026.pdf",
         },
         {
-          id: "icem-delegation-of-powers",
-          label: "Delegation of Administrative and Decision-Making Powers - MBA Department",
-          pdf: "/programs/MBA/icem_delegation_of_powers.pdf",
-        },
-        {
           id: "icem-policy-manual",
           label: "ICEM Policy Manual",
           pdf: "/programs/MBA/icem_policy_manual.pdf",
         },
+      ],
+    },
+    "MBA Department Organogram": {
+      type: "syllabus",
+      content: [
+        {
+          id: "mba-department-organogram",
+          label: "MBA Department Organogram",
+          pdf: "/programs/MBA/mba_department_organogram.pdf",
+        },
+      ],
+    },
+    "Delegation of Administrative and Decision-Making Powers - MBA Department": {
+      type: "syllabus",
+      content: [
+        {
+          id: "icem-delegation-of-powers",
+          label: "Delegation of Administrative and Decision-Making Powers - MBA Department",
+          pdf: "/programs/MBA/icem_delegation_of_powers.pdf",
+        },
+      ],
+    },
+    "MBA Placement Record": {
+      type: "syllabus",
+      content: [
         {
           id: "mba-placement-record-2021-25",
-          label: "MBA Placement Record - Batches 2021-23, 2022-24, 2023-25",
+          label: "MBA Placement Record",
           pdf: "/programs/MBA/mba_placement_record_2021_25.pdf",
         },
       ],

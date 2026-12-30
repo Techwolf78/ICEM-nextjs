@@ -8,6 +8,10 @@ import {
   FiGlobe,
   FiBriefcase,
   FiBook,
+  FiTarget,
+  FiAward,
+  FiTrendingUp,
+  FiExternalLink,
 } from "react-icons/fi";
 import FAQMBA from "@/components/FAQSections/FAQMBA";
 import Image from "next/image";
@@ -379,52 +383,72 @@ export default function MBA() {
       </div>
 
       {/* =======================
-          VISION & MISSION SECTION
+          VISION, MISSION, PEOs, POs & PSOs SECTION
       ======================= */}
       <div className="w-full bg-white py-10 md:py-16 text-black">
         <div className="max-w-7xl mx-auto px-6">
           {/* Section Header */}
           <div className="text-center mb-10 md:mb-14">
             <h2 className="text-3xl md:text-4xl font-bold text-secondary">
-              Vision &amp; Mission
+              Vision, Mission, PEOs, POs &amp; PSOs
             </h2>
-            <p className="text-gray-500 mt-2 max-w-xl mx-auto text-sm md:text-base">
+            <p className="text-gray-500 mt-2 max-w-2xl mx-auto text-sm md:text-base">
               Department of MBA — Indira College of Engineering and Management
             </p>
           </div>
 
-          {/* Vision Card */}
-          <div className="relative bg-gradient-to-br from-[#003c84] to-[#0a5cbf] text-white rounded-2xl shadow-xl p-8 md:p-12 mb-8 overflow-hidden">
+          {/* 1. Vision Card */}
+          <div className="relative bg-gradient-to-br from-[#003c84] to-[#0a5cbf] text-white rounded-2xl shadow-xl p-8 md:p-12 mb-10 overflow-hidden">
             {/* Decorative circle */}
             <div className="absolute -top-10 -right-10 w-48 h-48 rounded-full bg-white/5 pointer-events-none" />
             <div className="absolute -bottom-12 -left-12 w-64 h-64 rounded-full bg-white/5 pointer-events-none" />
 
-            <div className="relative z-10 flex items-start gap-5">
-              <div className="hidden md:flex items-center justify-center w-14 h-14 flex-shrink-0 rounded-full bg-white/20">
-                <FiEye className="w-7 h-7 text-white" />
+            <div className="relative z-10 flex flex-col md:flex-row md:items-start justify-between gap-5">
+              <div className="flex items-start gap-5">
+                <div className="hidden md:flex items-center justify-center w-14 h-14 flex-shrink-0 rounded-full bg-white/20">
+                  <FiEye className="w-7 h-7 text-white" />
+                </div>
+                <div>
+                  <h3 className="text-xl md:text-2xl font-bold mb-3 tracking-wide uppercase text-white/95">
+                    Our Vision
+                  </h3>
+                  <p className="text-white/90 leading-relaxed text-sm md:text-base">
+                    To sustain excellence in management education by nurturing
+                    competent, socially responsible, and visionary business
+                    leaders through a holistic approach to academic, professional,
+                    and personal development.
+                  </p>
+                </div>
               </div>
-              <div>
-                <h3 className="text-xl md:text-2xl font-bold mb-3 tracking-wide uppercase text-white/90">
-                  Our Vision
-                </h3>
-                <p className="text-white/85 leading-relaxed text-sm md:text-base">
-                  To sustain excellence in management education by nurturing
-                  competent, socially responsible, and visionary business
-                  leaders through a holistic approach to academic, professional,
-                  and personal development.
-                </p>
-              </div>
+              <a
+                href="/programs/MBA/mba_vision.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="self-start inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white/15 hover:bg-white/25 text-white text-xs font-semibold whitespace-nowrap transition-colors"
+              >
+                View PDF <FiExternalLink className="w-3.5 h-3.5" />
+              </a>
             </div>
           </div>
 
-          {/* Mission Cards */}
-          <div>
-            <h3 className="text-xl md:text-2xl font-bold text-secondary mb-6 flex items-center gap-3">
-              <span className="hidden md:flex items-center justify-center w-10 h-10 rounded-full bg-secondary/10">
-                <FiFlag className="w-5  h-5 md:w-8 md:h-8 text-secondary" />
-              </span>
-              Our Mission
-            </h3>
+          {/* 2. Mission Cards */}
+          <div className="mb-12">
+            <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
+              <h3 className="text-xl md:text-2xl font-bold text-secondary flex items-center gap-3">
+                <span className="hidden md:flex items-center justify-center w-10 h-10 rounded-full bg-secondary/10">
+                  <FiFlag className="w-5 h-5 text-secondary" />
+                </span>
+                Our Mission
+              </h3>
+              <a
+                href="/programs/MBA/mba_mission.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-secondary/10 hover:bg-secondary hover:text-white text-secondary text-xs font-semibold whitespace-nowrap transition-colors"
+              >
+                View PDF <FiExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
               {[
                 {
@@ -461,7 +485,7 @@ export default function MBA() {
                     <div className="flex items-center justify-center w-12 h-12 rounded-xl bg-secondary/10 text-secondary group-hover:bg-secondary group-hover:text-white transition-all duration-300">
                       {m.icon}
                     </div>
-                    <span className="text-xs font-bold text-secondary/60 tracking-widest">
+                    <span className="text-xs font-bold text-secondary/70 tracking-widest">
                       {m.code}
                     </span>
                   </div>
@@ -474,6 +498,167 @@ export default function MBA() {
                       {m.text}
                     </p>
                   </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* 3. Program Educational Objectives (PEOs) */}
+          <div className="mb-12">
+            <div className="relative bg-gradient-to-r from-[#1b6e80] to-[#278da4] text-white rounded-2xl shadow-lg p-5 md:p-6 mb-5 flex flex-wrap items-center justify-between gap-3 overflow-hidden">
+              <div className="absolute -top-8 -right-8 w-32 h-32 rounded-full bg-white/10 pointer-events-none" />
+              <div className="relative z-10 flex items-center gap-3">
+                <div className="flex items-center justify-center w-10 h-10 rounded-full bg-white/20">
+                  <FiTarget className="w-5 h-5 text-white" />
+                </div>
+                <h3 className="text-lg md:text-xl font-bold tracking-wide">
+                  Program Educational Objectives (PEOs)
+                </h3>
+              </div>
+              <a
+                href="/programs/MBA/mba_peos.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="relative z-10 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white text-xs font-semibold whitespace-nowrap transition-colors"
+              >
+                View PDF <FiExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {[
+                {
+                  code: "PEO1",
+                  text: "To equip the students with requisite knowledge, skills & right attitude necessary to provide effective leadership in a global environment.",
+                },
+                {
+                  code: "PEO2",
+                  text: "To develop sound knowledge of the entrepreneurial process and inculcate creativity and innovation among students.",
+                },
+                {
+                  code: "PEO3",
+                  text: "To make sustained efforts for holistic development of the students and thereby empower them and able to face the challenges posed by changing ways the industries function.",
+                },
+                {
+                  code: "PEO4",
+                  text: "To encourage lifelong learning, research orientation, and professional development for sustained career growth in a dynamic global business environment.",
+                },
+              ].map((peo) => (
+                <div
+                  key={peo.code}
+                  className="flex gap-4 bg-[#278da4]/[0.06] border border-[#278da4]/25 border-l-4 border-l-[#278da4] rounded-xl p-5 hover:shadow-md hover:-translate-y-0.5 transition-all duration-300"
+                >
+                  <span className="flex-shrink-0 inline-flex items-center justify-center h-9 px-3 rounded-lg bg-[#278da4] text-white text-xs font-bold tracking-wider">
+                    {peo.code}
+                  </span>
+                  <p className="text-gray-700 text-sm leading-relaxed">
+                    {peo.text}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* 4. Program Outcomes (POs) */}
+          <div className="mb-12">
+            <div className="relative bg-gradient-to-r from-[#003c84] to-[#278da4] text-white rounded-2xl shadow-lg p-5 md:p-6 mb-5 flex flex-wrap items-center justify-between gap-3 overflow-hidden">
+              <div className="absolute -top-8 -right-8 w-32 h-32 rounded-full bg-white/10 pointer-events-none" />
+              <div className="relative z-10 flex items-center gap-3">
+                <div className="flex items-center justify-center w-10 h-10 rounded-full bg-white/20">
+                  <FiAward className="w-5 h-5 text-white" />
+                </div>
+                <h3 className="text-lg md:text-xl font-bold tracking-wide">
+                  Program Outcomes (POs)
+                </h3>
+              </div>
+              <a
+                href="/programs/MBA/mba_pos.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="relative z-10 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white text-xs font-semibold whitespace-nowrap transition-colors"
+              >
+                View PDF <FiExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              {[
+                {
+                  code: "PO1",
+                  text: "Apply knowledge of management theories and practices to solve business problems.",
+                },
+                {
+                  code: "PO2",
+                  text: "Foster analytical and critical thinking abilities for data-based decision making.",
+                },
+                {
+                  code: "PO3",
+                  text: "Ability to develop value based leadership ability.",
+                },
+                {
+                  code: "PO4",
+                  text: "Ability to understand, analyze and communicate global, economic, legal, and ethical aspects of business.",
+                },
+                {
+                  code: "PO5",
+                  text: "Ability to lead themselves and others in the achievement of organizational goals, contributing effectively to a team environment.",
+                },
+              ].map((po) => (
+                <div
+                  key={po.code}
+                  className="bg-white border border-[#003c84]/20 border-t-4 border-t-[#003c84] rounded-xl p-5 hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 flex flex-col gap-3"
+                >
+                  <span className="self-start inline-flex items-center justify-center h-8 px-3 rounded-full bg-[#003c84]/10 text-[#003c84] text-xs font-bold tracking-wider">
+                    {po.code}
+                  </span>
+                  <p className="text-gray-700 text-sm leading-relaxed">
+                    {po.text}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* 5. Program Specific Outcomes (PSOs) */}
+          <div>
+            <div className="relative bg-gradient-to-r from-[#278da4] to-[#003c84] text-white rounded-2xl shadow-lg p-5 md:p-6 mb-5 flex flex-wrap items-center justify-between gap-3 overflow-hidden">
+              <div className="absolute -top-8 -right-8 w-32 h-32 rounded-full bg-white/10 pointer-events-none" />
+              <div className="relative z-10 flex items-center gap-3">
+                <div className="flex items-center justify-center w-10 h-10 rounded-full bg-white/20">
+                  <FiTrendingUp className="w-5 h-5 text-white" />
+                </div>
+                <h3 className="text-lg md:text-xl font-bold tracking-wide">
+                  Program Specific Outcomes (PSOs)
+                </h3>
+              </div>
+              <a
+                href="/programs/MBA/mba_psos.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="relative z-10 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white text-xs font-semibold whitespace-nowrap transition-colors"
+              >
+                View PDF <FiExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {[
+                {
+                  code: "PSO1",
+                  text: "Develop entrepreneurial capabilities and industry readiness by applying managerial knowledge, innovation, and practical business skills to solve real-world organizational problems.",
+                },
+                {
+                  code: "PSO2",
+                  text: "Demonstrate research-oriented analytical and critical thinking for evidence-based decision making.",
+                },
+              ].map((pso) => (
+                <div
+                  key={pso.code}
+                  className="flex gap-4 bg-[#003c84]/[0.05] border border-[#003c84]/20 border-l-4 border-l-[#003c84] rounded-xl p-5 hover:shadow-md hover:-translate-y-0.5 transition-all duration-300"
+                >
+                  <span className="flex-shrink-0 inline-flex items-center justify-center h-9 px-3 rounded-lg bg-[#003c84] text-white text-xs font-bold tracking-wider">
+                    {pso.code}
+                  </span>
+                  <p className="text-gray-700 text-sm leading-relaxed">
+                    {pso.text}
+                  </p>
                 </div>
               ))}
             </div>

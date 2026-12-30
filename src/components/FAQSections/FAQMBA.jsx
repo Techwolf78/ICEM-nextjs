@@ -143,6 +143,16 @@ const staffData = [
 // ================== SYLLABUS DATA ==================
 const syllabusList = [
   {
+    id: "mba-syllabus-course-structure-2026-pattern-final",
+    label: "MBA Syllabus and Course Structure 2026 Pattern - Semester I to IV (Final)",
+    pdf: "/programs/MBA/mba_syllabus_course_structure_2026_pattern_final.pdf",
+  },
+  {
+    id: "mba-course-structure-2026-pattern-signed",
+    label: "MBA Course Structure 2026 Pattern - Semester I to IV (Signed)",
+    pdf: "/programs/MBA/mba_course_structure_2026_pattern_signed.pdf",
+  },
+  {
     id: "mba-rules-exam-26-27",
     label: "MBA Rules & Exam Guidelines (A.Y. 2026-27)",
     pdf: "/programs/MBA/MBA RULES &  EXAM Guidelines _26-27.pdf",

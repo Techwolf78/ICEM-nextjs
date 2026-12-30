@@ -29,11 +29,6 @@ const mobileNavItems = [
   { name: "examination", label: "Examination", href: "/about/examination" },
   { name: "alumni", label: "Alumni", href: "/alumni" },
   { name: "research", label: "Research", href: "/research" },
-  {
-    name: "strategicPlan",
-    label: "Strategic Plan",
-    href: "/strategic-plan",
-  },
 ];
 
 const Navbar = () => {
@@ -441,15 +436,6 @@ const Navbar = () => {
                   className="hover:text-secondary transition-colors duration-200 px-1"
                 >
                   FRA Fee Structure
-                </Link>
-
-                <span className="text-gray-400">|</span>
-
-                <Link
-                  href="/strategic-plan"
-                  className="hover:text-secondary transition-colors duration-200 px-1"
-                >
-                  Strategic Plan
                 </Link>
 
                 <span className="text-gray-400">|</span>

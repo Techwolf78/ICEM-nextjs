@@ -358,6 +358,11 @@ export default function FAQMBA() {
           label: "Teaching Cases Details",
           pdf: "/programs/MBA/teaching_cases.pdf",
         },
+        {
+          id: "teaching-cases-book-published-isbn",
+          label: "Teaching Cases Book Published with ISBN No.",
+          pdf: "/programs/MBA/teaching_cases_book_published_isbn.pdf",
+        },
       ],
     },
 
@@ -467,16 +472,6 @@ export default function FAQMBA() {
           id: "mba-placement-record-2021-25",
           label: "MBA Placement Record - Batches 2021-23, 2022-24, 2023-25",
           pdf: "/programs/MBA/mba_placement_record_2021_25.pdf",
-        },
-      ],
-    },
-    "Teaching Cases": {
-      type: "syllabus",
-      content: [
-        {
-          id: "teaching-cases-book-published-isbn",
-          label: "Teaching Cases Book Published with ISBN No.",
-          pdf: "/programs/MBA/teaching_cases_book_published_isbn.pdf",
         },
       ],
     },

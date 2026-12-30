@@ -435,6 +435,26 @@ export default function FAQMBA() {
         },
       ],
     },
+    "Course Outcome Autonomy 2024 Pattern": {
+      type: "syllabus",
+      content: [
+        {
+          id: "mba-course-outcomes-2024-pattern",
+          label: "MBA Course Outcomes - 2024 Pattern (Batch 2024-26 and 2025-27)",
+          pdf: "/programs/MBA/mba_course_outcomes_2024_pattern.pdf",
+        },
+      ],
+    },
+    "Course Outcome Autonomy 2026 Pattern": {
+      type: "syllabus",
+      content: [
+        {
+          id: "mba-course-outcomes-2026-pattern",
+          label: "MBA Course Outcomes - 2026 Pattern (Batch 2026-28 onwards)",
+          pdf: "/programs/MBA/mba_course_outcomes_2026_pattern.pdf",
+        },
+      ],
+    },
     "NBA Documents": {
       type: "syllabus",
       content: [
@@ -689,14 +709,29 @@ export default function FAQMBA() {
       type: "syllabus",
       content: [
         {
-          id: "mba-newsletter-nov-feb-2025-26",
-          label: "ICEM MBA Newsletter (November 2025 - February 2026)",
-          pdf: "/programs/MBA/newsletter_icemmbanov_2025.pdf",
+          id: "mba-newsletter-2018-19-mar",
+          label: "MBA Newsletter 2018-19 (March 2019) - Campus Drone Issue 03",
+          pdf: "/programs/MBA/mba_newsletter_2018_19_mar.pdf",
         },
         {
-          id: "mba-newsletter-sep-oct-2025",
-          label: "ICEM MBA Newsletter (September 2025 - October 2025)",
-          pdf: "/programs/MBA/icem_mba_sep_oct_2025_newsletter.pdf",
+          id: "mba-newsletter-2022-23-oct-feb",
+          label: "MBA Newsletter 2022-23 (Oct 2022-Feb 2023) - The Campus Chronicle Vol I",
+          pdf: "/programs/MBA/mba_newsletter_2022_23_oct_feb.pdf",
+        },
+        {
+          id: "mba-newsletter-2025-26-sep-oct",
+          label: "MBA Newsletter 2025-26 (Sept-Oct 2025) - The Campus Chronicle",
+          pdf: "/programs/MBA/mba_newsletter_2025_26_sep_oct.pdf",
+        },
+        {
+          id: "mba-newsletter-2025-26-nov-feb",
+          label: "MBA Newsletter 2025-26 (Nov 2025-Feb 2026) - Campus Chronicles",
+          pdf: "/programs/MBA/mba_newsletter_2025_26_nov_feb.pdf",
+        },
+        {
+          id: "mba-newsletter-2026-jul-dec",
+          label: "MBA Newsletter - The Campus Chronicle (July-December 2026)",
+          pdf: "/programs/MBA/mba_newsletter_2026_jul_dec.pdf",
         },
       ],
     },
